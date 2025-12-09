@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class ejerciciosRepaso {
+public class cajero {
     public static void main(String[] args) {
 
        // Desarrollar un programa que simule las operaciones básicas de un cajero automático.
